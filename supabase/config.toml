@@ -1,0 +1,6 @@
+project_id = "auto-cell"
+
+[functions.ai-search]
+# The handler verifies each user's access token with Supabase Auth. This
+# supports projects using signing keys other than the legacy JWT secret.
+verify_jwt = false

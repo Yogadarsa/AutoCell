@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Auto Cell Online (Chrome)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "toolArgs": [
+        "--dart-define-from-file=supabase.online.json",
+        "--web-port=3000"
+      ]
+    },
+    {
+      "name": "Auto Cell Online (Device)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--dart-define-from-file=supabase.online.json"
+      ]
+    }
+  ]
+}

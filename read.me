@@ -1,0 +1,13 @@
+Auto Cell 1.0.0 | Android build instructions
+
+Open a terminal here, in the folder containing pubspec.yaml.
+Use Flutter 3.32.1 with Dart 3.8.1, Git, JDK 21, Android SDK platform 35,
+Android build tools and NDK 27.0.12077973. Connect to the internet.
+
+flutter doctor -v
+flutter pub get
+flutter build apk --release --dart-define-from-file=supabase.online.json
+
+Output file: build/app/outputs/flutter-apk/app-release.apk
+Install on Android 6.0 or newer. This coursework build uses debug signing.
+For detailed setup, installation, web launch and demo mode, see README.md.
